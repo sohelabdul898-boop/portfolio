@@ -65,21 +65,19 @@ export const Education = [
     {
         id: 0,
         img: school,
-        school: "Saoner Public School,Nagpur",
-        date: "Apri 2021 -  march 2022",
+        school: "Saoner Public School",
+        date: "April 2021 -  march 2022",
         grade: "84.50%",
-        desc: "I completed my class 10 education from Saoner Public School, Saoner District Nagpur, under the SSS board, where I studied Science with Computer",
-        degree: "SSC(X) Scinece and Computer",
-
-
+        desc: "I completed my class 10 education from Saoner Public School, Saoner District Nagpur, under the SSC board, where I studied Science with Computer",
+        degree: "SSC(X) Science and Computer",
     },
     {
         id: 1,
         img: colleges,
         school: "Bhalerao junior Science college",
-        date: "june 2023 -  march 2024",
+        date: "june 2022 -  march 2024",
         grade: "66.80%",
-        desc: "I completed my class 12 education from Saoner Public School, Govardhan, under the CBSE board, where I studied Physics, Chemistry, and Mathematics (PCM)",
+        desc: "I completed my class 12 education from Bhalerao junior Science college , under the HSC board, where I studied Physics, Chemistry, and Mathematics (PCM)",
         degree: "HSC(XII) PCMB",
     },
     {
@@ -89,33 +87,41 @@ export const Education = [
         date: "sept 2024 - june 2028",
         grade: "7.89 cgpa and and Iam 3rd year",
         desc: "I am currently in 3rd year B-tech Computer Science from (JIT) Nagpur.Throughout my studies, I was immersed in a variety of subjects that deepened my understanding of computing and technology. From exploring Data Structures and Algorithms to diving into Web Development and Database Management Systems, I gained practical insights into the world of software development. My time at  JIT College allowed me to work on projects that applied theoretical concepts to real-world problems ",
-        degree: "B-technolgy (Computer Science)"
+        degree: "(B-Tech),Bachelor-technolgy,(Computer Science)"
 
     }
 ];
 export const project = [
     {
         id: 0,
-        title: "Blog app",
+        title: "Blog App",
         description: "A app that can upload your image also write your description also there is the login and logout features and user friendly",
         img: blog,
-        tags: ["html", "tailwind css", "js", "React js ", "Appwrite as the backend service", "API", "redux toolkit"],
+        tags: ["Html", "Tailwind css", "js", "React js ", "Appwrite as the backend service", "API", "Redux Toolkit"],
         github: "https://github.com/sohelabdul898-boop/js-project/tree/main/new%20js/project14",
     },
     {
         id: 1,
-        title: "Wheather app",
-        description: "A app that can check your current wheather",
+        title: "Wheather App",
+        description: "A App That Can check your current wheather",
         img: wheather,
-        tags: ["HTML", "tailwind", "Js", "Reactjs", "API"],
+        tags: ["HTML", "Tailwind", "JavaScript", "ReactJs", "API"],
         github: "",
     },
     {
         id: 2,
         title: "TODO LIST",
-        description: "Its is the Basic application that you have to add dialy task ",
+        description: "Its is The Basic Application That You Have To Add Dialy Task ",
         img: toodo,
-        tags: ["Reactjs", "js", "redux toolkit"],
+        tags: ["ReactJs", "Js", "Redux Toolkit"],
         github: "https://github.com/sohelabdul898-boop/js-project/tree/main/new%20js/project12/src"
     },
+    {
+        id: 3,
+        title: "AI Resume Builder",
+        description: "Lets build your first resume for the job ",
+        img: "",
+        tags: ["ReactJs", "Js", "Redux Toolkit", "StrapiBackend"],
+        github: ""
+    }
 ];

@@ -16,7 +16,7 @@ const section = document.getElementById(sectionId)
         {/* Navigation Links - Responsive */}
         <nav className="flex flex-wrap justify-center space-x-4 sm:space-x-6 mt-4">
           {[
-            { name: "About", id: "About" },
+            { name: "About", id: "about" },
             { name: "Skills", id: "skills" },
             // { name: "Experience", id: "experience" },
             { name: "Projects", id: "work" },
