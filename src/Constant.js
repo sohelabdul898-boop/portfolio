@@ -20,6 +20,7 @@ import vscodeLogo from "./assets/skillinfo/vscodelogo.jpg";
 import toodo from "./assets/project/toodo.png";
 import wheather from "./assets/project/wheatherimg.png";
 import colleges from "./assets/education/colleges.jpg"
+import  airesume  from "./assets/project/ai resume.png";
 
 export const skillinfo = [
     {
@@ -93,35 +94,30 @@ export const Education = [
 ];
 export const project = [
     {
-        id: 0,
-        title: "Blog App",
-        description: "A app that can upload your image also write your description also there is the login and logout features and user friendly",
-        img: blog,
-        tags: ["Html", "Tailwind css", "js", "React js ", "Appwrite as the backend service", "API", "Redux Toolkit"],
-        github: "https://github.com/sohelabdul898-boop/js-project/tree/main/new%20js/project14",
+         id: 0,
+        title: "AI Resume Builder",
+        description: "Lets build your first resume for the job ",
+        img: airesume,
+        webapp:" http://localhost:5175/",
+        tags: ["ReactJs", "JavaScript", "Redux Toolkit", "StrapiBackend"],
+        github: "https://github.com/sohelabdul898-boop/ai--resume--bulider"
     },
     {
         id: 1,
-        title: "Wheather App",
-        description: "A App That Can check your current wheather",
-        img: wheather,
-        tags: ["HTML", "Tailwind", "JavaScript", "ReactJs", "API"],
-        github: "",
-    },
-    {
-        id: 2,
         title: "TODO LIST",
         description: "Its is The Basic Application That You Have To Add Dialy Task ",
         img: toodo,
+webapp:"",
         tags: ["ReactJs", "Js", "Redux Toolkit"],
         github: "https://github.com/sohelabdul898-boop/js-project/tree/main/new%20js/project12/src"
     },
     {
-        id: 3,
-        title: "AI Resume Builder",
-        description: "Lets build your first resume for the job ",
-        img: "",
-        tags: ["ReactJs", "Js", "Redux Toolkit", "StrapiBackend"],
-        github: ""
+         id: 2,
+        title: "Blog App",
+        description: "A app that can upload your image also write your description also there is the login and logout features and user friendly",
+         img: blog,
+          webapp:"  http://localhost:5173/",
+         tags: ["Html", "Tailwind css", "js", "React js ", "Appwrite as the backend service", "API", "Redux Toolkit"],
+         github: "https://github.com/sohelabdul898-boop/js-project/tree/main/new%20js/project14",
     }
 ];
