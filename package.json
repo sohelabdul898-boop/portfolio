@@ -11,7 +11,10 @@
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
     "@tailwindcss/vite": "^4.3.5",
+    "framer-motion": "^15.0.3",
     "prop-types": "^15.8.1",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
@@ -20,7 +23,8 @@
     "react-router-dom": "^7.18.2",
     "react-simple-typewriter": "^5.0.1",
     "react-toastify": "^11.1.0",
-    "tailwindcss": "^4.3.5"
+    "tailwindcss": "^4.3.5",
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "@types/react": "^19.2.18",
