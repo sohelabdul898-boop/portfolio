@@ -1,5 +1,9 @@
 import { useState } from 'react'
 import Navbar from './Component/Navbar/Navbar'
+import About from "./Component/About/About"
+import Skills from './Component/Skills/Skills'
+
+import Footer from './Component/footer/Footer'
 
 
 function App() {
@@ -8,7 +12,14 @@ function App() {
   return (
     <>
     <Navbar/>
-     
+    <About/>
+    <Skills/>
+   
+
+
+
+
+     <Footer/>
     </>
   )
 }

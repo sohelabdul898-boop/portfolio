@@ -1,4 +1,4 @@
-import {canvas} from "@react-three/fiber"
+import { Canvas } from "@react-three/fiber";
 export default function Scene({ children, className = "" }) {
   return (
     <div className={`absolute inset-0 ${className}`}>
