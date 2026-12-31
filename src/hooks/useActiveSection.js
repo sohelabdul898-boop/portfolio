@@ -1,7 +1,7 @@
 // src/hooks/useActiveSection.js
 
 import { useEffect, useState } from "react";
-import { navLinks } from "../data/navLinks";
+import { navLinks } from "../data/navlink";
 
 export default function useActiveSection() {
   const ids = navLinks.map((link) => link.href.replace("#", ""));
