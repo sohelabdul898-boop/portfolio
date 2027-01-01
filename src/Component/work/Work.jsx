@@ -1,7 +1,7 @@
 // src/components/Work/Work.jsx
 
 import { motion } from "framer-motion";
-import projects from "../../data/projects"
+import {projects} from "../../data/projects"
 import { stagger } from "../../lib/animation";
 import BlurBob from "../effects/BlurBob";
 import SectionTitle from "../ui/SectionTitle";
